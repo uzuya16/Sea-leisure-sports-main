@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+
+
+/* reset */
+* {margin: 0; padding: 0;}
+li {list-style: none;}
+a {text-decoration: none; color: #2E3552;}
+img {max-width: 100%; height: auto; display: block; vertical-align: top;}
+
+
+
+

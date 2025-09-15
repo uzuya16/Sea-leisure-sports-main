@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+body {font-size: 10px;}
+
+/*  header   */
+header {position: absolute; width: 100%;z-index: 1;}
+header .centerbox {padding-top: 27px; ; display: flex; justify-content: space-between; align-items: center;}
+header h1 {display: block; }
+header .gnb {display: flex; gap: 10em; }
+header .gnb li {font-size: clamp(1.4em, 2.5vw, 2em); font-family: 'SpoqaHanSansNeo-Bold'; }
+header .gnb li a {padding: 20px 0; color: #0E2E5B;  display: block;}
+
+
+/*  footer   */
+footer {max-height: 320px; background: #0E2E5B; display: flex; justify-content: center; color: #fff; font-size: clamp(10px, 2vw, 13px); font-family: 'SpoqaHanSansNeo-Medium';}
+footer .f_info  {display: flex; justify-content: space-between; align-items: center; padding: 130px 0; gap: 132px;}
+footer .f_info .pver {display: flex; gap: 132px; justify-content: center; align-items: center;}
+footer .f_info .p1 { }
+footer .f_info .p2 {}

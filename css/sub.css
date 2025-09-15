@@ -1,0 +1,166 @@
+@charset "UTF-8";
+
+@import url(font.css);
+@import url(reset.css);
+@import url(common.css);
+
+
+/* subpage */
+.centerbox {max-width: 1300px; margin: 0 auto; width: 100%; padding: 0 20px;}
+
+/* 대회일정 */
+#visual1 {width: 100%;height: 570px; background: url(../img/haeder2.png); background-size: cover;}
+
+section.schedule .section_box {width: 1300px; margin: 0 auto; margin-top: 82px; color: #0E2E5B; position: relative; margin-bottom: 31px;}  
+section.schedule .section_box p {font-family: 'GmarketSansMedium'; font-size: 14px; position: absolute; top: -8px;}
+section.schedule .section_box .text {font-family: 'GmarketSansBold'; font-size: 32px;}
+section.schedule .section_box .text span {font-family: 'GmarketSansBold'; font-size: 32px; background: #0E2E5B; color: #fff; line-height: 32px; text-align: center; height: 35px; padding-top: 4px; }
+
+.line {width: 1295px; margin: 31px auto 31px; border: 0.5px solid #D5E3F5;}
+
+.ts {width: 425px; height: 43px; display: flex; justify-content: space-between; margin: 0 auto;}
+.ts .t1 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
+.ts .t2 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
+.ts .t3 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
+.ts .t4 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
+.ts li a {height: 100%; display: flex; justify-content: center; align-items: center; text-align: center;}
+
+ul.ts li:hover {background: #5A88C9;}
+ul.ts li:hover a {color: #fff;}
+
+/* TS누르면 고정 */
+.ts li.active {background: #5A88C9;}
+.ts li.active a {color: #fff;}
+
+
+.poster_box .poster_2 {width: 1300px; display: flex; justify-content: space-between; margin: 70px 0 ;}
+.poster_box .poster_2 .poster1 {width: 607px; height: 633px;}
+.poster_box .poster_2 .poster2 {width: 607px; height: 633px;}
+.poster_box .poster_3 { width: 1300px; display: flex; justify-content: space-between;}
+.poster_box .poster_3 .poster1 {width: 607px; height: 633px;}
+.poster_box .poster_3 .poster2 {width: 607px; height: 633px;}
+
+
+
+
+
+.poster_box {max-width: 1300px; margin: 164px auto; display: block; }
+.poster_box .post {display: flex; justify-content: space-between; margin-top: 40px; flex-wrap: wrap; gap: 50px 0 ;}
+.poster_box .post .poster {flex: 0 0 48%; height: 633px; border-radius: 30px; background: #5A88C9; border: 1px solid #5A88C9; overflow: hidden; position: relative;}
+.poster_box .post .poster figure img {width: 100%; height: auto; display: block; }
+.poster_box .post .poster .textbox h3 {font-family: 'SpoqaHanSansNeo-Bold'; color: #fff; font-size: 35px; text-align: center; padding-top: 38px;}
+.poster_box .post .poster .textbox p {font-family: 'SpoqaHanSansNeo-Bold'; font-size: 16px; color: #fff;text-align: center; padding-top: 2px;}
+.poster_box .post .poster .merong {display: none;}
+
+.poster_box .post .poster .textbox {}
+.poster_box .post .poster:hover .textbox {position: absolute; inset: 0; /* top/right/bottom/left:0 */ background: rgba(0,0,0,0.7); display: flex; flex-direction: column; justify-content: center; align-items: center; opacity: 0; opacity:1 ; cursor: pointer;}
+
+
+
+
+
+
+
+.modal {position: fixed; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.8); top: 0; left: 0; z-index: 10; display: none;}
+.modal .info_box {width: 700px; height: 700px; border-radius: 50px; background: #fff; position: fixed; left: 50%; top: 50%; transform: translate(-50%,-50%);}
+.modal .info_box .title {font-size: 100px; padding: 50px;}
+.modal .btn_close {position: absolute; width: 60px; height: 60px; top: 20px; right: 20px; border: 1px solid #000; cursor: pointer;}
+.modal .btn_close:before {content: ""; position: absolute; width: 40px; height: 2px; background: #000; left: 50%;top: 50%;transform: translate(-50%,-50%)  rotate(45deg);}
+.modal .btn_close:after {content: ""; position: absolute; width: 40px; height: 2px; background: #000; left: 50%;top: 50%;transform: translate(-50%,-50%)  rotate(-45deg);}
+
+
+
+
+.modal .info_box {
+    width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    background: #fff;
+    padding: 40px;
+    position: relative;
+}
+
+/* 닫기 버튼 */
+.modal .btn_close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 30px; height: 30px;
+    cursor: pointer;
+}
+.modal .btn_close:before,
+.modal .btn_close:after {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 20px; height: 2px;
+    background: #000;
+}
+.modal .btn_close:before { transform: translate(-50%,-50%) rotate(45deg); }
+.modal .btn_close:after { transform: translate(-50%,-50%) rotate(-45deg); }
+
+/* header */
+.modal_content .header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.modal_content .month {
+    background: #5A88C9;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+.modal_content .title_area h3 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0E2E5B;
+}
+.modal_content .title_area .org {
+    font-size: 16px;
+    color: #555;
+}
+
+/* 상세정보 */
+.modal_content .info_table ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.modal_content .info_table li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.modal_content .info_table strong {
+    display: inline-block;
+    width: 90px;
+    color: #0E2E5B;
+}
+
+/* 하단 안내 */
+.modal_content .notice {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* 다운로드 버튼 */
+.modal_content .download_box {
+    margin-top: 20px;
+    text-align: right;
+}
+.modal_content .download {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #0E2E5B;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
