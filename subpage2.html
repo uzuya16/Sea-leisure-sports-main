@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>해양레저스포츠_스포츠대회일정</title>
+    <title>해양레저스포츠_예약일정</title>
     <link rel="stylesheet" href="css/sub.css"> <!-- 서브 -->
 </head>
 
@@ -24,24 +24,124 @@
 
 
             <div class="line"></div>
-
-            <ul class="sub_ts">
-                <li class="t1"><a href="#">부산송도</a></li>
-                <li class="t2"><a href="#">경남진주</a></li>
-                <li class="t3"><a href="#">강원강릉</a></li>
-                <li class="t4"><a href="#">경북상주</a></li>
-                <li class="t4"><a href="#">양양수산항</a></li>
-                <li class="t4"><a href="#">음성군차곡</a></li>
+            <ul class="ts">
+                <li data-region="busan" class="active">부산송도</li>
+                <li data-region="jinju">경남진주</li>
+                <li data-region="gangneung">강원강릉</li>
+                <li data-region="sangju">경북상주</li>
+                <li data-region="yangyang">양양수산항</li>
+                <li data-region="eumseong">음성군차곡</li>
             </ul>
-
             <div class="line"></div>
 
+            <!-- 부산 -->
+            <div class="region-box busan active">
+                <div class="img_box">
+                    <img src="img/sub2_image.png" alt="poster">
+                </div>
+                <div class="text_box">
+                    <h3>부산 송도 해양레저스포츠센터</h3>
+                    <div class="text">
+                        <ul>
+                            <li><p>주소</p><span>부산 서구 송도해변로50 송도해양레포츠센터 해변쪽 1층</span></li>
+                            <li><p>연락처</p><span>051-717-2883</span></li>
+                            <li><p>운영일자</p><span>2025년~7월2일 ~ 9월28일 (매주 월,화 휴무)</span></li>
+                            <li><p>체험시간</p><span>카약/모터보트 (10:00~11: 00 ) (11:30~12:30) (14:00~15:00) (15:30~16:30)</span></li>
+                            <li><p></p> <span>체험스킨스쿠버 (10:00~12: 00 ) (14:00~16:00) </span></li>
+                            <li><p></p> <span>체험프리다이빙 (10:00~12: 00 ) (14:00~16:00) </span></li>
+                            <li><p></p> <span>카약/모터보트 체험- 젖어도 되는 복장 준비</span></li>
+                            <li><p></p> <span>체험스킨스쿠버/ 체험프리다이빙-슈트속에 입을 수영복 , 세면도구, 수건 준비</span></li>
+                        </ul>
+                        <p class="b_text">
+                            <span>* 체험교육은 해당 체험시간 10분 전까지 체험장에 도착하셔야 합니다.</span>
+                            <span>* 예약시스템은 1개월 단위로 오픈됩니다. (매달 오픈일은 커뮤니티>공지사항 참고)</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="line"></div>
+
+
+    <div class="container">
+        <div class="calendar-section">
+            <div class="header">
+                <div class="month">6월</div>
+                <div class="reservation-notes">
+                    <ul>
+                        <li>• 예약 후 해당 체험 시간 10분 전까지 체험장에 도착하셔야 합니다.</li>
+                        <li>• 예약 시스템은 1개월 단위로 오픈됩니다.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <table class="calendar">
+                <thead>
+                    <tr>
+                        <th>일</th>
+                        <th>월</th>
+                        <th>화</th>
+                        <th>수</th>
+                        <th>목</th>
+                        <th>금</th>
+                        <th>토</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="red-date">1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td class="red-date">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td>
+                    </tr>
+                    <tr>
+                        <td class="red-date">15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td>
+                    </tr>
+                    <tr>
+                        <td class="red-date">22</td><td>23</td><td>24</td><td>25</td><td>26</td><td><span class="selected-date selected-date-wrapper">27</span></td><td>28</td>
+                    </tr>
+                    <tr>
+                        <td class="red-date">29</td><td>30</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="time-selection-section">
+            <div class="top-button">예약목록확인</div>
+            
+            <div class="selection-title">방문시간 선택</div>
+            
+            <div class="selected-date-display">2025년 06월 27일 금요일</div>
+
+            <ul class="time-slots-list">
+                <li class="time-slot-item">
+                    <div class="time-slot-time">10:00</div>
+                    <a href="#" class="apply-button"><span>»</span> 방문 상담 신청</a>
+                </li>
+                <li class="time-slot-item">
+                    <div class="time-slot-time">11:30</div>
+                    <a href="#" class="apply-button"><span>»</span> 방문 상담 신청</a>
+                </li>
+                <li class="time-slot-item">
+                    <div class="time-slot-time">14:00</div>
+                    <a href="#" class="apply-button"><span>»</span> 방문 상담 신청</a>
+                </li>
+                <li class="time-slot-item">
+                    <div class="time-slot-time">15:30</div>
+                    <a href="#" class="apply-button"><span>»</span> 방문 상담 신청</a>
+                </li>
+            </ul>
+        </div>
+    </div>
 
 
 
-        <footer>
-            <!-- footer 자리 -->
-        </footer>
+
+
+            <footer>
+                <!-- footer 자리 -->
+            </footer>
 
     </div>
 

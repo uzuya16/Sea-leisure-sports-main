@@ -35,14 +35,15 @@ $('.ts li').click(function(e) {
     $(this).addClass('active');
 });
 
-// TS태그 누르면 고정
-$('.sub_ts li').click(function(e) {
-    e.preventDefault(); // a 태그 기본 이동 방지
 
-    // 모든 li에서 active 제거
-    $('.sub_ts li').removeClass('active');
+// 지역 탭 전환
+$('.ts li').click(function() {
+  let region = $(this).data('region');
 
-    // 현재 클릭한 li에 active 추가
-    $(this).addClass('active');
+  $('.ts li').removeClass('active');
+  $(this).addClass('active');
+
+  $('.region-box').removeClass('active');
+  $('.' + region).addClass('active');
 });
 

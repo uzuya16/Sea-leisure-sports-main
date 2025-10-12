@@ -18,11 +18,8 @@ section.schedule .section_box .text span {font-family: 'GmarketSansBold'; font-s
 
 .line {width: 1295px; margin: 31px auto 31px; border: 0.5px solid #D5E3F5;}
 
-.ts {width: 425px; height: 43px; display: flex; justify-content: space-between; margin: 0 auto; font-size: 17px; font-weight: bold;}
-.ts .t1 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.ts .t2 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.ts .t3 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.ts .t4 {width: 99px; height: 43px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
+.ts {display: flex; gap: 15px; justify-content: center; margin: 0 auto; font-size: 17px; font-weight: bold;}
+.ts li {padding: 10px 30px; border-radius: 30px; background: #b6c7df; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff; cursor: pointer;}
 .ts li a {height: 100%; display: flex; justify-content: center; align-items: center; text-align: center;}
 
 ul.ts li:hover {background: #5A88C9;}
@@ -113,15 +110,6 @@ ul.ts li:hover a {color: #fff;}
     align-items: center;
     gap: 20px;
     margin-bottom: 30px; /* 여백 조정 */
-}
-
-.month {
-    background: #5A88C9;
-    color: #fff;
-    font-size: 22px;
-    font-weight: bold;
-    padding: 10px 20px;
-    border-radius: 15px; /* 이미지와 유사하게 조정 */
 }
 
 .title_area h3 {
@@ -215,17 +203,228 @@ ul.ts li:hover a {color: #fff;}
 
 
 /* subpage2 */
+.region-box {display: flex; justify-content: center; gap: 60px; align-items: flex-start; margin: 100px 0;}
+.region-box .img_box {flex: 0 0 auto; display: flex; justify-content: center; }
+.region-box .img_box img {width: 400px; max-width: 100%; display: block; border-radius: 30px;}
+.region-box .text_box {}
+.region-box .text_box h3 {font-size: 36px; font-weight: normal; margin-bottom: 30px;}
+.region-box .text_box .text {display: flex; flex-direction: column; gap: 50px;}
+.region-box .text_box .text ul {}
+.region-box .text_box .text ul li {display: flex;}
+.region-box .text_box .text ul li p {font-size: 20px; width: 105px; font-weight: bold;}
+.region-box .text_box .text ul li span {font-size: 18px;}
+.region-box .text_box .text .b_text {display: flex; flex-direction: column; font-size: 18px;}
 
-.sub_ts {width: 937px; height: 43px; display: flex; justify-content: space-between; margin: 0 auto; font-size: 17px; font-weight: bold;}
-.sub_ts .t1 {padding: 10px 30px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.sub_ts .t2 {padding: 10px 30px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.sub_ts .t3 {padding: 10px 30px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.sub_ts .t4 {padding: 10px 30px; border-radius: 21px; background: #9EADC2; text-align: center; line-height: 43px; font-family: 'GmarketSansMedium'; color: #fff;}
-.sub_ts li a {height: 100%; display: flex; justify-content: center; align-items: center; text-align: center;}
 
-ul.sub_ts li:hover {background: #5A88C9;}
-ul.sub_ts li:hover a {color: #fff;}
 
-/* TS누르면 고정 */
-.sub_ts li.active {background: #5A88C9;}
-.sub_ts li.active a {color: #fff;}
+.container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; padding: 40px; background-color: white; border-radius: 10px; /* box-shadow: 0 0 10px rgba(0,0,0,0.05);  */ font-family: 'SpoqaHanSansNeo-Regular'; margin-bottom: 100px;}
+
+/* --- 달력스타일 --- */
+.calendar-section { flex: 0 0 55%;}
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.month {font-weight: bold; color: #1F58A8; font-size: 50px;}
+.reservation-notes { font-size: 14px; color: #DB4A2B; margin-left: 20px; }
+.reservation-notes ul { list-style: none; padding: 0; margin: 0; }
+.reservation-notes li { margin-bottom: 5px; }
+
+.calendar { border-collapse: collapse; width: 100%; text-align: center; font-size: 1.1em; }
+.calendar th { background-color: #f7f7f7; padding: 15px 0; font-weight: normal; color: #333; }
+.calendar td { border: 1px solid #eee; padding: 20px 0; width: calc(100% / 7); cursor: pointer; color: #666; }
+.calendar th:nth-child(1), .calendar td:nth-child(1) { color: #e54c4c; }
+.calendar th:nth-child(7), .calendar td:nth-child(7) { color: #5c6bc0; } 
+
+.calendar td.red-date { color: #e54c4c; }
+.calendar td:has(> .selected-date) {
+    position: relative;
+}
+.calendar td .selected-date {
+    display: inline-block;
+    width: 30px; 
+    height: 30px; 
+    line-height: 30px; 
+    border: 2px solid #3b82f6; 
+    border-radius: 50%;
+    background-color: transparent;
+    color: #3b82f6; 
+    font-weight: bold;
+}
+
+.calendar td:contains("27") {
+    position: relative;
+}
+.calendar td:contains("27"):not(:nth-child(1)):not(:nth-child(7)) { 
+    color: #3b82f6; 
+    font-weight: bold;
+}
+.calendar td:contains("27") {
+    z-index: 1;
+}
+.calendar td:contains("27")::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 35px; 
+    height: 35px; 
+    border: 2px solid #3b82f6;
+    border-radius: 50%;
+    background-color: transparent;
+    z-index: -1; 
+}
+.calendar td:hover { background-color: #fafafa; }
+.calendar td:contains("27"):hover { background-color: #f0f8ff; }
+
+/* 시간표 */
+.time-selection-section { flex: 0 0 40%;}
+.top-button { 
+    background-color: #DB4A2B; 
+    color: white; 
+    padding: 12px 20px; 
+    border-radius: 20px; 
+    text-align: center; 
+    font-weight: bold; 
+    cursor: pointer; 
+    font-size: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+    display: block;
+}
+
+.selection-title { 
+    background-color: #f0f0f0; 
+    padding: 15px; 
+    border-radius: 20px; 
+    text-align: center; 
+    font-weight: bold; 
+    color: #333; 
+    font-size: 20px; 
+    margin-bottom: 30px; 
+}
+
+.selected-date-display { 
+    text-align: center; 
+    color: #0D3C80; 
+    font-size: 20px; 
+    font-weight: bold; 
+    margin-bottom: 30px; 
+}
+
+.time-slots-list { list-style: none; padding: 0; }
+.time-slot-item { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; font-size: 18px; }
+.time-slot-time { font-weight: bold; color: #333; }
+.apply-button { 
+    background-color: #3b82f6; 
+    color: white; 
+    padding: 8px 15px; 
+    border-radius: 5px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 0.9em; 
+    display: inline-flex; 
+    align-items: center;
+    transition: background-color 0.2s; 
+}
+.apply-button:hover {
+    background-color: #306eb6;
+}
+.apply-button span { 
+    margin-right: 5px; 
+    font-weight: normal; 
+}
+
+
+
+
+/*  공지사항  */
+.board-container { max-width: 1000px; margin: 0 auto; padding: 20px; border-radius: 5px; margin-bottom: 100px; font-size: 18px;}
+
+/* --- 검색 영역 스타일 --- */
+.search-area { display: flex; gap: 10px; margin-bottom: 20px; border-bottom: 2px solid #3b82f6; padding-bottom: 15px; }
+.search-select { 
+    width: 80px;
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    background-color: white; 
+    appearance: none; /* 기본 드롭다운 화살표 제거 */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 512'%3E%3Cpath fill='%23333333' d='M137.4 374.6c12.5 12.5 32.8 12.5 45.3 0l128-128c9.2-9.2 11.9-22.9 6.9-34.9s-16.6-19.8-29.2-19.8L32 192c-12.6 0-24 7.4-29.2 19.8s-2.3 25.7 6.9 34.9l128 128z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 10px;
+}
+.search-input-group { display: flex; flex-grow: 1; border: 1px solid #ccc; border-radius: 4px; background-color: white; overflow: hidden; }
+.search-input { border: none; padding: 10px 15px; flex-grow: 1; font-size: 1em; outline: none; }
+.search-button { 
+    background-color: #f0f0f0; 
+    border: none; 
+    padding: 10px 15px; 
+    cursor: pointer; 
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+.search-button svg { width: 20px; height: 20px; fill: #333; }
+
+/* --- 탭 영역 스타일 --- */
+.tab-menu { margin-bottom: 20px; display: flex; }
+.tab-button { 
+    padding: 10px 20px; 
+    border: 1px solid #ccc; 
+    cursor: pointer; 
+    font-size: 1em;
+    white-space: nowrap;
+    transition: background-color 0.1s;
+}
+.tab-button.active { 
+    background-color: #3b82f6; 
+    color: white; 
+    border-color: #3b82f6; 
+    border-radius: 4px; 
+    z-index: 2; /* 활성화된 탭을 위로 올림 */
+}
+/* 비활성화된 탭의 테두리 및 위치 조정 */
+.tab-button:not(.active) { 
+    background-color: white; 
+    color: #666; 
+    border-radius: 4px; /* 비활성화 탭도 둥글게 */
+    margin-right: -1px; /* 테두리 겹치기 방지 */
+    z-index: 1; 
+}
+.tab-button:first-child:not(.active) { border-left: 1px solid #ccc; }
+
+
+/* --- 테이블 영역 스타일 --- */
+.board-table { width: 100%; border-collapse: collapse; font-size: 0.95em; }
+.board-table thead th { text-align: left; padding: 15px 10px; color: #999; font-weight: normal; border-bottom: 1px solid #ddd; }
+.board-table tbody td { padding: 15px 10px; border-bottom: 1px solid #eee; color: #333; }
+
+.board-table .col-type { width: 100px; color: #666; font-size: 0.9em; }
+.board-table .col-title { flex-grow: 1; text-align: left; }
+.board-table .col-date { width: 100px; text-align: center; color: #999; }
+.board-table .col-count { width: 80px; text-align: center; color: #999; }
+
+/* 공지사항 행 스타일 */
+.board-table tbody tr.notice td { color: #3b82f6; font-weight: bold; }
+.board-table tbody tr.notice .col-type { background-color: #f0f8ff; /* 공지사항 배경색 강조 (선택 사항) */ }
+.board-table tbody tr.notice .col-date { color: #3b82f6; }
+
+/* --- 더보기 버튼 스타일 --- */
+.more-button { 
+    text-align: center; 
+    padding: 30px 0; 
+    font-size: 1em; 
+    color: #666; 
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.more-button svg { 
+    width: 8px; 
+    height: 8px; 
+    margin-left: 5px; 
+    vertical-align: middle;
+    fill: #666;
+    transform: rotate(180deg); /* V 모양을 아래로 향하도록 회전 */
+}
