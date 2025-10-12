@@ -27,7 +27,7 @@ section {margin: 260px 0; }
 
 /*  section01    */
 .section1 .title {font-size: clamp(24px, 5vw, 76px); height: auto;  display: flex; align-items: center; justify-content: center; gap: 20px; }
-.section1 .num {border-top: 2px solid #2c3e50; font-size: clamp(32px, 8vw, 103px); color: #2c3e50; font-family: 'GmarketSansBold'; height: 114px;}
+.section1 .num {border-top: 2px solid #2c3e50; font-size:100px; color: #2c3e50; font-family: 'GmarketSansBold'; height: 114px;}
 .section1 .title span.tit {color: white; font-family: 'GmarketSansBold';  padding: 0 0; text-align: center; height: 82px; display: flex; align-items: center; overflow: hidden;}
 .section1 .part_title .title .tit strong {background-color: #2c3e50;  margin-top: -5px;}
 .section1 .blu {font-family:'GmarketSansMedium'; color: #2c3e50; display: flex; justify-content: center; font-size: clamp(18px, 4vw, 40px) }
@@ -54,7 +54,7 @@ section {margin: 260px 0; }
 
 /*  section02    */
 .section2 .part_title2 .title {font-size: clamp(24px, 5vw, 76px); display: flex; align-items: center; justify-content: center; gap: 20px; }
-.section2 .part_title2 .num {border-top: 2px solid #2c3e50; font-size: clamp(32px, 8vw, 103px);  color: #2c3e50; font-family: 'GmarketSansBold'; height: 114px;}
+.section2 .part_title2 .num {border-top: 2px solid #2c3e50; font-size: 100px;  color: #2c3e50; font-family: 'GmarketSansBold'; height: 114px;}
 .section2 .part_title2 .title span.tit {color: white; padding: 0 0; text-align: center; font-family: 'GmarketSansBold'; height: 82px; display: flex; align-items: center; overflow: hidden;}
 .section2 .part_title2 .title .tit strong {background-color: #2c3e50;  margin-top: -5px;}
 .section2 .part_title2 .tt {display: flex; justify-content: center; align-items: center; gap: 15px;}
@@ -70,13 +70,14 @@ section {margin: 260px 0; }
 .section2 .content_box .text ul {font-family: 'GmarketSansMedium'; display: flex; flex-direction: column;  justify-content: space-between; }
 .section2 .content_box .text ul li {width: 100%; display: flex; justify-content: space-between; border-bottom: 1px dotted #C2C2C2; padding: 18px 0;}
 .section2 .content_box .text ul li a {height: 100%; width: 100%; display: flex; justify-content: space-between; align-items: center; text-align: center; }
-.section2 .content_box .text ul li a span {font-size: clamp(12px, 2.5vw, 16px); color: #969696; font-family: 'GmarketSansMedium'; line-height: 32px;}
+.section2 .content_box .text ul li a p {font-size: clamp(12px, 2.5vw, 18px); font-family: 'GmarketSansMedium'; line-height: 32px;}
+.section2 .content_box .text ul li a span {font-size: clamp(12px, 2.5vw, 18px); color: #969696; font-family: 'GmarketSansMedium'; line-height: 32px;}
 
 
 
 /*  section03    */
 .section3 .part_title3 .title {font-size: clamp(24px, 5vw, 76px);/*  height: auto; */  display: flex; align-items: center; justify-content: center; gap: 20px; }
-.section3 .part_title3 .num {border-top: 2px solid #ffffff; font-size: clamp(32px, 8vw, 103px);  color: #ffffff; font-family: 'GmarketSansBold'; height: 114px;}
+.section3 .part_title3 .num {border-top: 2px solid #ffffff; font-size: 100px;  color: #ffffff; font-family: 'GmarketSansBold'; height: 114px;}
 .section3 .part_title3 .title span.tit {color: white; padding: 0 0; text-align: center; font-family: 'GmarketSansBold'; /* height: 82px; */ display: flex; align-items: center; overflow: hidden;}
 .section3 .part_title3 .title .tit strong {margin-top: -5px;}
 .section3 .part_title3 .blu {font-family:'GmarketSansMedium'; color: #ffffff; font-size: clamp(18px, 4vw, 40px);  gap: 15px; margin-bottom: 50px; display: flex; justify-content: center;}
@@ -89,7 +90,7 @@ section {margin: 260px 0; }
 .section3 .contentbox .info_box address p {font-size: clamp(12px, 2.5vw, 16px); font-family: 'GmarketSansMedium'; font-style: normal; color: #6C6C6C; padding-top: 5px;}
 .section3 .contentbox .info_box .tell {font-size: clamp(14px, 2.5vw, 19px); font-family: 'GmarketSansBold'; font-style: normal;position: absolute; top: 109px; left: 85px;}
 .section3 .contentbox .info_box .tell p {font-size: clamp(12px, 2.5vw, 16px); font-family: 'GmarketSansMedium'; font-style: normal; color: #6C6C6C; padding-top: 5px;}
-.section3 .contentbox .info_box .directions {font-size: clamp(14px, 2.5vw, 19px); font-family: 'GmarketSansBold'; font-style: normal; position: absolute; left: 702px; top: 19px; }
+.section3 .contentbox .info_box .directions {font-size: clamp(14px, 2.5vw, 19px); font-family: 'GmarketSansBold'; font-style: normal; position: absolute; right: 85px; top: 19px; }
 .section3 .contentbox .info_box .directions p {font-size: clamp(12px, 2.5vw, 16px); font-family: 'GmarketSansMedium'; font-style: normal; color: #6C6C6C;}
 .section3 .contentbox .info_box .directions .bus {font-size: clamp(12px, 2.5vw, 16px); font-family: 'GmarketSansMedium'; font-style: normal; color: #000;}
 .section3 .contentbox .info_box .directions .sub {font-size: clamp(12px, 2.5vw, 16px); font-family: 'GmarketSansMedium'; font-style: normal; color: #000;}
@@ -99,43 +100,226 @@ section {margin: 260px 0; }
 
 
 .root_daum_roughmap .wrap_controllers {display: none;}
-
+.mo_poster_box {display: none;}
 
 
 
 
 /*      메인페이지반응형    */
-@media (max-width: 1024px) {
-  header .gnb {gap: 40px;}
-  header .gnb li {font-size: clamp(14px, 2.5vw, 19px)}
+/* 태블릿 (1350px 이하) */
+@media (max-width: 1350px) {
+  .section1 .poster_box {display: none;}
+  .sct {margin: 150px auto 0 auto; }
+  
 
-  .section1 .poster_box {flex-wrap: wrap; height: auto; justify-content: center;}
-  .section1 .poster_box > div {width: 45%; height: auto; margin: 20px 10px;}
+
+  .mo_poster_box  {border: 1.5px solid #7E84A6; border-radius: 0 78px 0 78px; background: #fff; margin: 0 auto; margin: 50px; display: flex; overflow: hidden; white-space: nowrap; position: relative; padding: 80px 0; width: calc(100% - 100px); max-width: 1200px; height: 650px; overflow: hidden; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);}
+
+  .mo {border: 1.5px solid #7E84A6; border-radius: 0 78px 0 78px; background: #fff; margin: 0 auto; margin: 50px; display: flex; overflow: hidden; white-space: nowrap; position: relative; padding: 80px 0; width: calc(100% - 100px); max-width: 1200px; overflow: hidden; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);}
+
+  .mo_poster_box .post {display: inline-block; margin: 0 15px; vertical-align: top; flex: 0 0 369px; margin: 0 15px; display: flex; flex-direction: column; align-items: center;}
+
+  .slider-container {width: 100%; height: 100%; position: relative; overflow: hidden;}
+  .slider-track {display: flex; animation: slide 20s infinite linear; width: calc(399px * 12);}
+
+  .mo_poster_box .more_btn{border-bottom: 1px solid #7E84A6; color: #7E84A6; font-family: 'GmarketSansBold'; position: absolute; top: 53px; right: 58px; font-size: clamp(10px, 2vw, 13px); }
+  
+  .mo_poster_box .poster {width: 369px; height: 473px; border-radius: 20px; margin-bottom: 43px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #666; font-size: 14px; overflow: hidden;}
+  .mo_poster_box .poster img {width: 100%; height: 100%; object-fit: cover; border-radius: 20px;}
+  .mo_poster_box .post .tit1 {font-family: 'SpoqaHanSansNeo-Bold'; font-size: 16px; color: #2E3552; text-align: center; margin-bottom: 5px;}
+  .mo_poster_box .post .tit2 {font-family: 'SpoqaHanSansNeo-Bold'; font-size: 14px; color: #2E3552; text-align: center; margin-bottom: 5px;}
+  .mo_poster_box .post .tit3 {font-family: 'SpoqaHanSansNeo-Bold'; font-size: 14px; color: #2E3552; text-align: center}
+  @keyframes slide {
+            0% {transform: translateX(0);}
+            100% {transform: translateX(calc(-399px * 6)); /* 원본 6개 포스터만큼 이동 */}}
+  /* 호버 시 애니메이션 일시정지 */
+  .mo_poster_box:hover .slider-track {animation-play-state: paused;}
+        
 }
+
+        
+
+        
+
+
+/* 태블릿 (1024px 이하) */
+@media (max-width: 1024px) {
+  header .gnb {gap: 3rem;}
+  header .gnb li {font-size: clamp(14px, 2.5vw, 19px)}
+  
+  section {margin: 180px 0;}
+
+  .section1 .poster_box {flex-wrap: wrap; height: auto; justify-content: center; padding: 40px 20px;}
+  .section1 .poster_box > div {width: 45%; height: auto; margin: 20px 10px;}
+  .section1 .poster_box .post_1, 
+  .section1 .poster_box .post_2, 
+  .section1 .poster_box .post_3 {
+    width: 100%; 
+    max-width: 300px; 
+    height: auto;
+    margin: 10px;
+  }
+  .section1 .poster_box .poster01,
+  .section1 .poster_box .poster02,
+  .section1 .poster_box .poster03 {
+    width: 100%;
+    height: 300px;
+    margin: 20px 0;
+  }
+  
+  .section2 .content_box {padding: 40px 30px 60px;}
+  
+  .section3 .contentbox {height: auto;}
+  .section3 .contentbox .map_box {height: 400px;}
+  .section3 .contentbox .info_box {
+    height: auto;
+    flex-direction: column;
+    padding: 30px;
+    margin: 0;
+    border-radius: 0;
+  }
+  .section3 .contentbox .info_box .directions {
+    position: static;
+    left: auto;
+    top: auto;
+    margin-top: 20px;
+  }
+}
+
+
+
 
 /* 모바일 (768px 이하) */
 @media (max-width: 768px) {
-  header .centerbox {flex-direction: column; gap: 10px;}
-  header .gnb {flex-direction: column; gap: 10px; }
-  header .gnb li {font-size: clamp(12px, 2.5vw, 16px);}
 
-  #visual {height: 60vh;}
-  #visual .centerbox .textbox {top: 70%; /* 아래 치우침 방지 */text-align: center;}
-  #visual .centerbox .textbox strong {font-size: clamp(28px, 8vw, 60px);}
-  #visual .centerbox .textbox em {font-size: clamp(14px, 4vw, 24px);}
+  #visual {/* height: 60vh; */ background: url(../img/mo_topmain.png);}
+  #visual .centerbox .textbox {display: none;}
 
-  .section1 .poster_box > div {width: 100%;margin: 20px 0;}
+  
 
-  .section2 .content_box {flex-direction: column; padding: 20px;}
+  section {margin: 80px 0;}
+  .centerbox {padding: 0 15px;}
 
-  .section3 .contentbox .info_box {flex-direction: column; align-items: flex-start; height: auto; padding: 20px; position: static;}
-  .section3 .contentbox .info_box .directions {position: static; margin-top: 20px;}
+  .section1 .poster_box {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 15px;
+    border-radius: 0 30px 0 30px;
+  }
+  .section1 .poster_box > div {
+    width: 100%;
+    margin: 15px 0;
+    max-width: none;
+  }
+  .section1 .poster_box .post_1, 
+  .section1 .poster_box .post_2, 
+  .section1 .poster_box .post_3 {
+    height: auto;
+    margin: 15px 0;
+  }
+  .section1 .poster_box .poster01,
+  .section1 .poster_box .poster02,
+  .section1 .poster_box .poster03 {
+    height: 250px;
+    margin: 15px 0;
+    border-radius: 15px;
+  }
+  .section1 .poster_box .more_btn {
+    top: 20px;
+    right: 20px;
+  }
+
+  .section2 .content_box {
+    flex-direction: column; 
+    padding: 30px 20px;
+    border-radius: 0 30px 0 30px;
+  }
+  .section2 .content_box .text ul li {
+    padding: 15px 0;
+  }
+  .section2 .content_box .text ul li a {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .section2 .content_box .text ul li a p {
+    font-size: clamp(13px, 3vw, 15px);
+    line-height: 1.5;
+  }
+  .section2 .content_box .more_btn {
+    top: 20px;
+    right: 20px;
+  }
+
+  .section3 .contentbox {
+    border-radius: 0 30px 0 30px;
+  }
+  .section3 .contentbox .map_box {height: 300px;}
+  .section3 .contentbox .info_box {
+    flex-direction: column; 
+    align-items: flex-start; 
+    height: auto; 
+    padding: 25px; 
+    position: static;
+    margin: 0;
+  }
+  .section3 .contentbox .info_box address {
+    padding: 0;
+    margin-bottom: 15px;
+  }
+  .section3 .contentbox .info_box .tell {
+    position: static;
+    margin-bottom: 15px;
+  }
+  .section3 .contentbox .info_box .directions {
+    position: static; 
+    margin-top: 0;
+  }
+  .section3 .contentbox .info_box .directions p {
+    margin-bottom: 5px;
+  }
+
+  footer .f_info {
+    flex-direction: column;
+    gap: 30px;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  footer .f_info .pver {
+    flex-direction: column;
+    gap: 20px;
+  }
 }
 
 
 
 
 
-
-
-
+/* 작은 모바일 (480px 이하) */
+@media (max-width: 480px) {
+  .section1 .title,
+  .section2 .part_title2 .title,
+  .section3 .part_title3 .title {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .section1 .num,
+  .section2 .part_title2 .num,
+  .section3 .part_title3 .num {
+    height: auto;
+    border-top: none;
+    border-bottom: 2px solid;
+    padding-bottom: 10px;
+  }
+  
+  .section2 .part_title2 .tt {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .section3 .contentbox .info_box .directions p {
+    font-size: clamp(11px, 2.5vw, 13px);
+  }
+}
